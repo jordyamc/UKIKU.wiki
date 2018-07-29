@@ -118,7 +118,8 @@ Según la modificación que tengas que hacer en el paso uno puedes o no necesita
 
 Cada pagina tiene su propia cantidad de datos, debes agregar o eliminar las partes que no estén en la nueva información.
 
-![](https://github.com/jordyamc/UKIKU/blob/master/web/img/lay_ex_main.PNG) ![](https://github.com/jordyamc/UKIKU/blob/master/web/img/lay_ex_anime_info.PNG)
+![](https://github.com/jordyamc/UKIKU/blob/master/web/img/lay_ex_main.PNG)
+![](https://github.com/jordyamc/UKIKU/blob/master/web/img/lay_ex_anime_info.PNG)
 
 Tal vez esta sea la parte mas difícil, mas si apenas empiezas en este mundo de la programación, pero hey! no todo es fácil en esta vida.
 
