@@ -112,8 +112,21 @@ public LiveData<AnimeObject> getAnime(Context context, final String link, final 
 }
 ```
 
-Según la modificación que tengas que hacer en el paso uno puedes o no necesitar adaptar estas funciones
+Según la modificación que tengas que hacer en el paso uno puedes o no necesitar adaptar estas funciones.
 
 ## Paso 3: Modificar la UI para reflejar los cambios de datos
 
-Cada pagina tiene su propia cantidad de datos, debes agregar o eliminar las partes que no estén en la nueva información
+Cada pagina tiene su propia cantidad de datos, debes agregar o eliminar las partes que no estén en la nueva información.
+
+![](https://github.com/jordyamc/UKIKU/blob/master/web/img/lay_ex_main.PNG)
+![](https://github.com/jordyamc/UKIKU/blob/master/web/img/lay_ex_anime_info.PNG)
+
+Tal vez esta sea la parte mas difícil, mas si apenas empiezas en este mundo de la programación, pero hey! no todo es fácil en esta vida.
+
+Una vez modificada la UI tendrás que modificar parcialmente o si es demasiada modificación considera rehacer los ViewHolder, partes de la app donde se concentran todas las referencias e inicialización de las vistas, aquí es donde se configuran los valores iniciales, se establecen los OnClickListener, y después se llenan los campos usando la información del repositorio.
+
+## Para finalizar
+
+Se que modificar esta app no es fácil, no es que lo quisiera hacer así, si no que la hice lo mejor que pude, lo mejor optimizada y ligera posible, ahora, habiendo terminado de leer esta guía...
+
+#### Diviértete modificandola! :D
